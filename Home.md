@@ -18,17 +18,17 @@ adding up of the header files thess are required for the proper initialization o
 Compilers are the ones that allow us to write the programs in high-level easily understandable language however, machines don't know how to read high-level language thus compiler jumps in here to convert the high-level code into the assembly code which can be effectively processed by the machine.
 it optimizes the code using optimization algorithms unique to the types of compilers. thus making the program smaller and much faster.
 
-### third falls in-line is Assembly of the code: (notatallmain.s)
+### ##  third falls in-line is Assembly of the code: (notatallmain.s)
 
 though its name is assembly, the assembly equivalent of the source code has been converted to, in the previous step of compilation itself 
 here assembly code is converted into the machine code in the form of object (.o) file, for the gcc compiler the as.exe is the responsible process for performing this step.
 
-### and last but not least is Linking: (notatallmain.exe)
+### ## and last but not least is Linking: (notatallmain.exe)
 
 linking as the name suggests does the task of linking the user-given libraries to the executable file these libraries may include the files with extensions .o, .lib, .dll etc.
 this is done using the ld.exe (in case of the gcc compiler) it is to be noted that the linking using the ld command/ld.exe is the manual linking as such, the linker expects from you the libraries to link to the final .exe rather than finding them for you by itself like gcc does. as such if you are linking manually be ready to get haunted from the lot of errors.
 
-### Shifting gears to REVERSE:
+### ## Shifting gears to REVERSE:
 
 
 thus now we have the end product that is an executable now comes the task of reversing the same and the use of the right tool for it, we have host of multiple tools such as IDA, Ghidra, etc. 
